@@ -1,0 +1,6 @@
+
+# Build artifacts
+*.o
+hello
+pointer_demo
+array_pointer_demo
